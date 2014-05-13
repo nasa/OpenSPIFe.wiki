@@ -1,6 +1,6 @@
 ![logo](https://lh3.googleusercontent.com/-kBbgx2EtJb0/U3FlC9_NAMI/AAAAAAAABRU/JEStPYnN6sI/w529-h240-no/OpenSPIFe-logo.png)
 
-Welcome to NASA's Scheduling and Planning Interface for Exploration (SPIFe) project.  Here you'll find all the documentation needed for using SPIFe (pronounced "spee-phee") as well as contributing to its development.
+Welcome to NASA's Scheduling and Planning Interface for Exploration (SPIFe) project.  Here you'll find all the documentation needed for using SPIFe (pronounced "spee-fee") as well as contributing to its development.
 
 Many planning tools developed as user-facing interfaces to automated planning systems do not allow users enough flexibility to explore plans in a number of different ways, quickly understand complex sets of constraints and their implications, or experiment with different solutions without fear of losing work. Typically, such tools are architected in such a way that the user interface is integral to the underlying planning, scheduling, and simulation engine(s).  The Scheduling and Planning Interface for Exploration (SPIFe) is an integrated planning and scheduling toolkit based on hundreds of hours of expert observation, use, and refinement of state-of-the-art planning and scheduling technology for
 several applications within NASA.  It was designed from the ground up with the needs of the operational user in mind, and it presents unique solutions to a number of problems common in other commercial and homegrown systems.
