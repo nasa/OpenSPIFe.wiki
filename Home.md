@@ -12,5 +12,8 @@ SPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars Land
 1. Building and Running in Eclipse
 1. [Concepts and Components](https://github.com/nasa/OpenSPIFe/wiki/Concepts-and-Components)
 1. Quick Tour
-    1. Manipulating & Editing Activities
+    1. Views and Editors
+    1. Manipulating Activities
     1. Constraining Activities
+    1. Fixing Violations
+    1. Preferences
