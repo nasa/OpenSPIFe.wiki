@@ -3,15 +3,13 @@ If you don't have these tools installed, then download and install the following
 * [Java SE 7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 * [The Modeling Tools version of Eclipse](http://www.eclipse.org/downloads/)
 
-### Import the MCT projects from Github into Eclipse
-
-Assuming you're using the latest Java EE version:
+### Import the SPIFe projects from Github into Eclipse
 
 1) In Eclipse, navigate to "File" and select "Import"
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
-3) Select "URI" and click "Next"
+3) Select "Clone URI" and click "Next"
 
 4) In the "URI" field, enter the following: https://github.com/nasa/mct.git
 
