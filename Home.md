@@ -8,8 +8,8 @@ Many planning tools developed as user-facing interfaces to automated planning sy
 SPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars Lander mission, and the Mars Science Laboratory mission. It has also been adapted as preflight planning and a real-time analysis console tool that supports all phases of planning on the International Space Station (ISS), as well as several other flight projects and analogs.
 
 ## Table of Contents
-Prerequisites
-Our Recommended Setup
-Building and Running in Eclipse
-Detailed Guide
-Troubleshooting
+1. Prerequisites
+1. Our Recommended Setup
+1. Building and Running in Eclipse
+1. Detailed Guide
+1. Troubleshooting
