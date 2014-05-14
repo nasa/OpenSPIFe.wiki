@@ -16,3 +16,6 @@ In most cases feedback is presented to the user in realtime after each plan edit
 
 ### Resource Modeling
 SPIFe has the capability to display resource usage effects that are derived from the schedule and visualize resource modeling information of varying kinds from coarse approximations to extremely high resolution simulation data. It also supports a multitude of higher fidelity simulation engines to display things like power, geometry (e.g. position of sun relative to spacecraft), or data usage. The results of external modeling tools are transferred seamlessly to the SPIFe toolkit for display in the context of the planning session: alongside the timeline, in columns in the table editor, in fields in an inspector pane associated with each activity, and in the Plan Advisor if necessary. This allow users to immediately see the effect of plan changes within the same context and debug issues that potentially result from them.
+
+### The Europa Planner
+We have adapted the Europa planner and wrapped it as a set of eclipse plugins included them with Open SPIFe. The Europa plugins can be seen as a set of services that can be called by applications through a simple API. This API provides answers to queries about activities, constraints between them, how to modify them, and so on.
