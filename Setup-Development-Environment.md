@@ -1,5 +1,5 @@
 ### Prerequisite
-If you don't have these tools installed, please reference, download, and install the following resources:
+If you don't have these tools installed, then download and install the following resources:
 
-Install the [Modeling Tools] version of Eclipse(http://www.eclipse.org/downloads/)
+[The Modeling Tools version of Eclipse](http://www.eclipse.org/downloads/)
 
