@@ -10,5 +10,5 @@ SPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars Land
 ## Getting Started
 1. [Setup Development Environment](https://github.com/nasa/OpenSPIFe/wiki/Setup-Development-Environment)
 1. Building and Running in Eclipse
-1. Detailed Guide
-1. Troubleshooting
+1. [Concepts and Components](https://github.com/nasa/OpenSPIFe/wiki/Concepts-and-Components)
+1. Quick Tour
