@@ -13,13 +13,13 @@ If you don't have these tools installed, then download and install the following
 
 3) Select "Clone URI" and click "Next"
 
-![1-3](https://github.com/abencomo/images/blob/master/ImportFromGit_2.png?raw=true)
+![1-3](https://github.com/abencomo/images/raw/master/ImportFromGit_2.png)
 
 4) In the "URI" field, enter the following: https://github.com/nasa/OpenSPIFe.git
 
 5) The remaining necessary fields should auto-fill, then click "Next"
 
-![1-5](https://github.com/abencomo/images/blob/master/ImportFromGit_3.png?raw=true)
+![1-5](https://github.com/abencomo/images/raw/master/ImportFromGit_3.png)
 
 6) In the "Branch Selection" dialog, "master" should already be checked so click "Next"
 
@@ -27,7 +27,7 @@ If you don't have these tools installed, then download and install the following
 
 8) Now ensure "Import Existing Projects" is selected and click "Next"
 
-![1-8](https://github.com/abencomo/images/blob/master/ImportFromGit_4.png?raw=true)
+![1-8](https://github.com/abencomo/images/raw/master/ImportFromGit_4.png)
 
 9) Import all the projects, check click "Next" and then "Finish"
 
