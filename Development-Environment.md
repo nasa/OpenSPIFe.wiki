@@ -39,6 +39,6 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
-2) Type "target" in the search box, as show below.
+2) Type "target" in the search box, select the SPIFe target, and click "Next"
 
 ![2-2](https://github.com/abencomo/images/blob/master/Target_1.png?raw=true)
