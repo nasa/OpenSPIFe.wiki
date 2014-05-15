@@ -9,7 +9,7 @@ If you don't have these tools installed, then download and install the following
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
-![1-2](https://github.com/abencomo/images/blob/master/ImportFromGit_1.png)
+![1-2](https://raw.githubusercontent.com/abencomo/images/master/ImportFromGit_1.png)
 
 3) Select "Clone URI" and click "Next"
 
