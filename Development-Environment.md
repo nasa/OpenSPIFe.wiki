@@ -50,6 +50,6 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 ![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
 
-4) If you have a dialog like the one shown below, then you need to select the "/nebula/snapshot" target and click "**Edit...**"
+4) If you have a dialog like the one shown below, then you need to select the "../nebula/snapshot" target and click "**Edit...**"
 
 ![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
