@@ -3,6 +3,7 @@ If you don't have these tools installed, then download and install the following
 * [Java SE 7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 * [The Modeling Tools version of Eclipse](http://www.eclipse.org/downloads/)
 
+---
 ### Import the SPIFe projects from Github into Eclipse
 
 1) From Eclipse top menu, navigate to "File" and select "Import..."
@@ -35,8 +36,9 @@ If you don't have these tools installed, then download and install the following
 
 NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
 
-### Select the SPIFe target definition
 ---
+### Select the SPIFe target definition
+
 1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
 2) Type "target" in the search box, select the SPIFe target, and click "Edit..."
