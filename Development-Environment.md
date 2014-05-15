@@ -67,6 +67,6 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 ![3-2](https://raw.githubusercontent.com/abencomo/images/master/Launch_Configuration.png)
 
-**Congratulations!**  Your development environment is now set up.
+If you see SPIFe as shown below, then **Congratulations!**  Your development environment is now set up.
 
 ![Launch](https://raw.githubusercontent.com/abencomo/images/master/SPIFeFirstLaunch.png)
