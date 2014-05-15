@@ -42,3 +42,7 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 2) Type "target" in the search box, select the SPIFe target, and click "Edit..."
 
 ![2-2](https://github.com/abencomo/images/blob/master/Target_1.png?raw=true)
+
+It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then dialog should list the bundles as shown below.
+
+![2-3](https://github.com/abencomo/images/blob/master/Target_Bundles.png?raw=true)
