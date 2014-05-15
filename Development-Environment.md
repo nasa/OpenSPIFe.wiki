@@ -5,7 +5,7 @@ If you don't have these tools installed, then download and install the following
 
 ### Import the SPIFe projects from Github into Eclipse
 
-1) From Eclipse the top menu, navigate to "File" and select "Import"
+1) From Eclipse top menu, navigate to "File" and select "Import"
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
