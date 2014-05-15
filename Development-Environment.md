@@ -9,6 +9,8 @@ If you don't have these tools installed, then download and install the following
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
+![2](https://github.com/abencomo/images/blob/master/ImportFromGit_1.png?raw=true)
+
 3) Select "Clone URI" and click "Next"
 
 4) In the "URI" field, enter the following: https://github.com/nasa/OpenSPIFe.git
