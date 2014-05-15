@@ -54,6 +54,6 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 ![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
 
-5) On the Edit Content dialog, deselect the "Group by Category" check box, and select "Nebula CDateTime Widget" and "Nebula Widgets" options. Then click "Finish"
+5) On the Edit Content dialog, deselect the "Group by Category" check box, and select "Nebula CDateTime Widget" and "Nebula Widgets" options. Then click "Finish". The Target Content dialog should now look like the one on step 3 above so complete that step.
 
 ![2-5] (https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_2.png)
