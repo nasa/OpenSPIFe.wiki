@@ -57,3 +57,10 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 5) On the Edit Content dialog, deselect the "Group by Category" check box, and select "Nebula CDateTime Widget" and "Nebula Widgets" options. Then click "Finish". The Target Content dialog should now look like the one on step 3 above so complete that step.
 
 ![2-5] (https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_2.png)
+
+---
+### Launch SPIFe from Eclipse
+
+1) From Eclipse top menu, navigate to "Run" and select "Debug Configurations..."
+
+![3-1](https://raw.githubusercontent.com/abencomo/images/master/Launch_Configuration.png)
