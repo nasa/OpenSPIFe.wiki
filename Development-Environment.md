@@ -34,3 +34,5 @@ If you don't have these tools installed, then download and install the following
 ![9](https://github.com/abencomo/images/blob/master/ImportFromGit_5.png?raw=true)
 
 NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
+
+### Select the SPIFe target definition
