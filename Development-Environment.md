@@ -17,9 +17,9 @@ If you don't have these tools installed, then download and install the following
 
 4) In the "URI" field, enter the following: https://github.com/nasa/OpenSPIFe.git
 
-![4](https://github.com/abencomo/images/blob/master/ImportFromGit_3.png?raw=true)
-
 5) The remaining necessary fields should auto-fill, then click "Next"
+
+![4](https://github.com/abencomo/images/blob/master/ImportFromGit_3.png?raw=true)
 
 6) In the "Branch Selection" window, everything should already be checked; click "Next"
 
