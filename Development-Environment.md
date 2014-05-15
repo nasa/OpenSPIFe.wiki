@@ -53,3 +53,7 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 4) If you have a dialog like the one shown below, then you need to select the "../nebula/snapshot" target and click "**Edit...**"
 
 ![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
+
+5) On the Edit Content dialog, deselect the "Group by Category" check box, and select "Nebula CDateTime Widget" and "Nebula Widgets" options. Then click "Finish"
+
+![2-5] (https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_2.png)
