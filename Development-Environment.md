@@ -63,4 +63,6 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 1) From Eclipse top menu, navigate to "Run" and select "Debug Configurations..."
 
-![3-1](https://raw.githubusercontent.com/abencomo/images/master/Launch_Configuration.png)
+2) On the left side tree, select "SPIFe.product" under "Eclipse Application" and click "Debug"
+
+![3-2](https://raw.githubusercontent.com/abencomo/images/master/Launch_Configuration.png)
