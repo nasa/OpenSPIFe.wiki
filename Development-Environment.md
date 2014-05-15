@@ -9,7 +9,7 @@ If you don't have these tools installed, then download and install the following
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
-![1-2](https://github.com/abencomo/images/blob/master/ImportFromGit_1.png?raw=true)
+![1-2](https://github.com/abencomo/images/blob/master/ImportFromGit_1.png)
 
 3) Select "Clone URI" and click "Next"
 
@@ -31,7 +31,7 @@ If you don't have these tools installed, then download and install the following
 
 9) Import all the projects, check click "Next" and then "Finish"
 
-![1-9](https://github.com/abencomo/images/blob/master/ImportFromGit_5.png?raw=true)
+![1-9](https://github.com/abencomo/images/raw/master/ImportFromGit_5.png)
 
 NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
 
@@ -41,8 +41,8 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 2) Type "target" in the search box, select the SPIFe target, and click "Edit..."
 
-![2-2](https://github.com/abencomo/images/blob/master/Target_1.png?raw=true)
+![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
 
 3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below.  If there are not errors, then click "Finish" and "OK" on Preferences dialog.
 
-![2-3](https://github.com/abencomo/images/blob/master/Target_Bundles.png?raw=true)
+![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
