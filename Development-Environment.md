@@ -45,4 +45,4 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below.  If there are not errors, then click "Finish" and "OK" on Preferences dialog.
 
-![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
+![2-3](https://raw.githubusercontent.com/abencomo/images/master/details-in-tl.png)
