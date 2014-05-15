@@ -5,7 +5,7 @@ If you don't have these tools installed, then download and install the following
 
 ### Import the SPIFe projects from Github into Eclipse
 
-1) In Eclipse, navigate to "File" and select "Import"
+1) From Eclipse the top menu, navigate to "File" and select "Import"
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
@@ -16,6 +16,8 @@ If you don't have these tools installed, then download and install the following
 ![3](https://github.com/abencomo/images/blob/master/ImportFromGit_2.png?raw=true)
 
 4) In the "URI" field, enter the following: https://github.com/nasa/OpenSPIFe.git
+
+![4](https://github.com/abencomo/images/blob/master/ImportFromGit_3.png?raw=true)
 
 5) The remaining necessary fields should auto-fill, then click "Next"
 
