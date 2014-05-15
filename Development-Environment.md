@@ -5,7 +5,7 @@ If you don't have these tools installed, then download and install the following
 
 ### Import the SPIFe projects from Github into Eclipse
 
-1) From Eclipse top menu, navigate to "File" and select "Import"
+1) From Eclipse top menu, navigate to "File" and select "Import..."
 
 2) Expand the "Git" folder, select "Projects from Git" and click "Next"
 
@@ -36,3 +36,5 @@ If you don't have these tools installed, then download and install the following
 NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
 
 ### Select the SPIFe target definition
+
+1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
