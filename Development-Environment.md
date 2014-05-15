@@ -34,9 +34,9 @@ If you don't have these tools installed, then download and install the following
 ![1-9](https://github.com/abencomo/images/raw/master/ImportFromGit_5.png)
 
 NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
----
-### Select the SPIFe target definition
 
+### Select the SPIFe target definition
+---
 1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
 2) Type "target" in the search box, select the SPIFe target, and click "Edit..."
