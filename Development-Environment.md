@@ -42,7 +42,7 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
-2) Type "target" in the search box, select the SPIFe target, and click "Edit..."
+2) Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
 
 ![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
 
