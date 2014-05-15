@@ -46,6 +46,10 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 ![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
 
-3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.  To fix that got to step 4.
+3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.  To fix that go to step 4.
 
 ![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
+
+4) If you have a dialog as the one shown below, then you need to select the 
+
+![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
