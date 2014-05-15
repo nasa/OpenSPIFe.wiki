@@ -38,6 +38,7 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 ---
 ### Select the SPIFe target definition
+The Target Platform refers to the plug-ins which SPIFe will be built and run against. SPIFe target definitions is managed on the Target Platform Preference Page.
 
 1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
@@ -45,6 +46,7 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 ![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
 
-3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below.  If there are not errors, then click "Finish" and "OK" on Preferences dialog.
+3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. Then, click "Finish" and "OK" on Preferences dialog. If there are errors     broken
+target definition
 
 ![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
