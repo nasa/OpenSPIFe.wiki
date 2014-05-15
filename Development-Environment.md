@@ -1,7 +1,7 @@
 ### Prerequisites
 If you don't have these tools installed, then download and install the following resources:
 * [Java SE 7 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
-* [The Modeling Tools version of Eclipse](http://www.eclipse.org/downloads/)
+* [The Modeling Tools version of Eclipse Kepler (4.3.2)](http://www.eclipse.org/downloads/)
 
 ---
 ### Import the SPIFe projects from Github into Eclipse
