@@ -21,11 +21,13 @@ If you don't have these tools installed, then download and install the following
 
 ![4](https://github.com/abencomo/images/blob/master/ImportFromGit_3.png?raw=true)
 
-6) In the "Branch Selection" window, everything should already be checked; click "Next"
+6) In the "Branch Selection" dialog, "master" should already be checked so click "Next"
 
-7) In the "Local Destination" window, configure as needed; click "Next"
+7) In the "Local Destination" dialog, set the directory for the location destination and click "Next"
 
 8) Now ensure "Import Existing Projects" is selected and click "Next"
+
+![8](https://github.com/abencomo/images/blob/master/ImportFromGit_4.png?raw=true)
 
 9) Import all the projects, click "Next" and then "Finish"
 
