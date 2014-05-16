@@ -23,7 +23,7 @@ Some of the most salient features of the activity definition are:
 The ObjectDef is a way to specify the additional objects in the planning scenario. CrewMembers are a great example in that they are complex objects that have time, claim and availability restrictions.
 
 ####EResourceDef
-Resources are defined as the environmental things we wish to track. They can either be in terms of discrete modes (StateResource) or numeric resources that have either a maximum capacity of one (IndividualResourceType) or a range of possible values (NumericResource).
+Resources are defined as the environmental things we wish to track. They can either be in terms of discrete modes (EStateResourceDef) or numeric resources that have a range of possible values (ENumericResourceDef).
 
 ----
 ###EPlan
