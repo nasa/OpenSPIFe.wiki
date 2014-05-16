@@ -28,7 +28,7 @@ Resources are defined as the environmental things we wish to track. They can eit
 ----
 ###Plan Representation
 
-As opposite to the Activity Dictionary, the plan model is actually an EMF ecore model. The core plan representation consists of three concrete EMF classes:
+As opposite to the Activity Dictionary, the plan model is actually an EMF ecore model. The core plan representation consists of three main concrete EMF classes:
 
 * __EPlan__ representing the plan as a whole
 * __EActivity__ representing a single activity or event
