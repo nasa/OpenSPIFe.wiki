@@ -10,6 +10,24 @@ The definition of the Activity Dictionary can be found in the gov.nasa.ensemble.
 
 Implementing a model using the Dictionary.ecore yields the meta-model for the plan itself. Thus, from the perspective of the Activity Dictionary, the Dictionary.ecore is a metamodel, but from the perspective of the plan, the Dictionary.ecore is a meta-meta-model. Regardless of the level of modeling, implementing an Activity Dictionary is highly domain specific. Defining WHAT EActivityDef elements are available and what their metadata / effects / requirements / constraints are is highly specified to the task that is being planned and scheduled for. This information is intended to be agnostic of the persistence mechanism used to store the data. Using EMF's ecore, the data can be modeled for use in any file file or database schema. Creating a model from the Dictionary.ecore is similar to creating a model based on EMF's ecore so it can be done using standard Eclipse EMF editors.
 
+####ActivityDef
+The main component of the activity dictionary is the ActivityDef object. It defines the metadata, resource effects and constraints in a static way. That means that for each ActivityDef defined, subsequent instantiation of those elements in the plan will statically contain the information defined. For example, a SLEEP Activity Definition will zero out all assigned crew member time resources for all scheduled instances of that activity definition in the plan.
+
+Some of the most salient features of the activity definition are:
+
+    **Parameters** - Either as a SimpleParameterType (int, double, boolean, etc) or ObjectParameterType (pointing to instances of ObjectDefs), they allow planners to specify the metadata of the activity
+    **Requirements** - The activity specification of resource requirements to evaluate at runtime for potential violations
+    **Effects** - The effect that the activity can have on resources (start and end effect)
+
+####ObjectDef
+The ObjectDef is a way to specify the additional objects in the planning scenario. CrewMembers are a great example in that they are complex objects that have time, claim and availability restrictions.
+
+####Resource
+Resources are defined as the environmental things we wish to track. They can either be in terms of discrete modes (StateResource) or numeric resources that have either a maximum capacity of one (IndividualResourceType) or a range of possible values (NumericResource).
+
+####ContainerDef
+The definition of the container metadata across OPTIMIS. Similar to ActivityDef, but simpler (no effects, requirements, etc)
+
 ----
 ###EPlan
 
