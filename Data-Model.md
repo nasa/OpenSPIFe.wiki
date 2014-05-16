@@ -34,7 +34,7 @@ As opposite to the Activity Dictionary, the plan model is actually an EMF ecore 
 * __EActivity__ representing a single activity or event
 * __EActivityGroup__ representing a group of related activities or events 
 
->EMF models used in SPIFe can generally be found as files with the extension .ecore in the model folder of a plugin.
+>SPIFe uses several EMF models and they can generally be found as files with the extension .ecore in the model folder of a plugin.
 
 All plan elements have a reference property called 'data' which holds onto any EMF object and makes it editable without the need for compilation. Note that this holds onto an EMF EClass and not necessarily an EActivityDef object like in the eAD. This allows for expanded association of Activities and the data that it can hold.
 
