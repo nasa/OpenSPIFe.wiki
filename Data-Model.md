@@ -68,5 +68,4 @@ The TemporalMember class is used to represent the start time, duration, and end 
 * __ResourceUpdater__ -- works out the effects of plan activities on resource profiles using a dependency network (DependencyNetworkManager).
 * __TemporalEdgeManagerMember__ -- used by the ActivityRequirementPlanAdvisor and the ProfileConstraintPlanAdvisor to keep track of the start and end times of activities and the times of resource profile data points.
 * __TemporalNetworkMember__ -- used by the ConstraintsPlanAdvisor to determine when the plan's network of temporal constraints is inconsistent and to provide suggestions on how to fix discovered inconsistencies.
-
 * __ResourceProfileMember__ -- used to associate resource profiles with a SPIFe plan.  A list of all the Profiles can be retrieved with the getResourceProfiles method and a specific Profile can be retrieved given its ID using the getProfile method.
