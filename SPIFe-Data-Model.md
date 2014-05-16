@@ -11,11 +11,11 @@ The definition of the Activity Dictionary can be found in the gov.nasa.ensemble.
 Implementing a model using the Dictionary.ecore yields the meta-model for the plan itself. Thus, from the perspective of the Activity Dictionary, the Dictionary.ecore is a metamodel, but from the perspective of the plan, the Dictionary.ecore is a meta-meta-model. Regardless of the level of modeling, implementing an Activity Dictionary is highly domain specific. Defining WHAT EActivityDef elements are available and what their metadata / effects / requirements / constraints are is highly specified to the task that is being planned and scheduled for. This information is intended to be agnostic of the persistence mechanism used to store the data. Using EMF's ecore, the data can be modeled for use in any file file or database schema. Creating a model from the Dictionary.ecore is similar to creating a model based on EMF's ecore so it can be done using standard Eclipse EMF editors.
 
 ####ActivityDef
-The main component of the activity dictionary is the EActivityDef element. It defines the metadata, resource effects and constraints in a static way. That means that for each defined EActivityDef, subsequent instantiation of those elements in the plan will statically contain the information defined. For example, a SLEEP Activity Definition will zero out all assigned crew member time resources for all scheduled instances of that activity definition in the plan.
+The main component of the Activity Dictionary is the EActivityDef element. It defines the metadata, resource effects and constraints in a static way. That means that for each defined EActivityDef, subsequent instantiation of those elements in the plan will statically contain the information defined. For example, a SLEEP Activity Definition will zero out all assigned crew member time resources for all scheduled instances of that activity definition in the plan.
 
 Some of the most salient features of the activity definition are:
 
-* __Parameters__ - Either as a SimpleParameterType (int, double, boolean, etc) or ObjectParameterType (pointing to instances of ObjectDefs), they allow planners to specify the metadata of the activity.
+* __Parameters__ - Either as a simple type (int, double, boolean, etc) or as an object type (e.g. pointing to instances of ObjectDefs), they allow planners to specify the metadata of the activity.
 * __Requirements__ - The activity specification of resource requirements to evaluate at runtime for potential violations.
 * __Effects__ - The effect that the activity can have on resources (start and end effect).
 
