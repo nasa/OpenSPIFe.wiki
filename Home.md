@@ -1,4 +1,4 @@
-![logo](https://github.com/abencomo/images/blob/master/OpenSPIFe-logo-1.png?raw=true)
+![_](https://github.com/abencomo/images/blob/master/OpenSPIFe-logo-1.png?raw=true)
 
 Welcome to NASA's Scheduling and Planning Interface for Exploration (SPIFe) project.  Here you'll find all the documentation needed for using SPIFe (pronounced "spee-fee") as well as contributing to its development.
 
