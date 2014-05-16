@@ -18,3 +18,4 @@ SPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars Land
     1. Constraining Activities
     1. Fixing Violations
     1. Preferences
+1. [Bug Tracker](https://github.com/nasa/OpenSPIFe/issues)
