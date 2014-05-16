@@ -26,6 +26,6 @@ The ObjectDef is a way to specify the additional objects in the planning scenari
 Resources are defined as the environmental things we wish to track. They can either be in terms of discrete modes (EStateResourceDef) or numeric resources that have a range of possible values (ENumericResourceDef).
 
 ----
-###EPlan
+###Plan Data Model
 
 All plan elements have a reference property called 'data' which holds onto any EMF object and makes it editable without the need for compilation. Note that this holds onto an EMF EClass and not necessarily an EActivityDef object. This allows for expanded association of Activities and the data that it can hold.
