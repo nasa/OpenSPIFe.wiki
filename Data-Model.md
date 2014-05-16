@@ -46,4 +46,4 @@ The core plan representation only models the structural aspects of a plan; other
 
 ####Temporal Member
 
-erwer
+The TemporalMember class is used to represent the start time, duration, and end time of a plan element and to control how the temporal information for a parent activity group relates to the temporal information of its child activity groups and activities.  If the useChildTimes attribute for an activity group is true, then the start time of the activity group is determined from the earliest start time of its children and the end time of the activity group is determined from the latest end time of its children.  On the other hand, if the useParentTimes attribute for a child plan element is true, then the start time, duration, and end time of the child element are determined by offsets relative to its parent plan element. The startOffsetTimepoint and endOffsetTimepoint attributes indicate whether the start time (resp. end time) of the child element is offset with respect to the parent elements start or end.  The startOffsetAmount and endOffsetAmount attributes give the size of the respective offsets. 
