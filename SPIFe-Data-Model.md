@@ -3,6 +3,8 @@ The Activity Dictionary (also referred to as the eAD) is the basic method by whi
 ### The Metamodel
 The definition of the Activity Dictionary can be found in the gov.nasa.ensemble.dictionary plugin under /model/Dictionary.ecore. This model is effectively an extension of EMF's ecore meta-model. The fundamental modeled element in the Dictionary.ecore is the EActivityDef. This is an extension of EClass and adds some basic attributes like duration, description, category, as well as the more complex list of containment references such as effects (claimable, numeric, state, shared, etc) and requirements (numeric, state). The Dictionary.ecore is a metamodel which defines the types of things allowed by the model itself. Creating a model is akin to implementing the language provided and supplying a set of EActivityDef elements, each with a unique set of metadata to capture and persist data, as well as a set of effects and requirements that are processed in order to define the validity and/or impact of the activity on its environment. In other words, the Dictionary.ecore is NOT the actual model, but a metamodel that defines the things capable of being described by an Ensemble planning application natively without code changes / recompilation.
 
+>If you are not familiar with with modeling technologies, then you can think of a metamodel as a way of defining Java classes (that is, 
+
 ----
 ###Implementing an Activity Dictionary (eAD)
 
