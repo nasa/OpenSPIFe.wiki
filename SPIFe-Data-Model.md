@@ -19,7 +19,7 @@ Some of the most salient features of the activity definition are:
 * __Requirements__ - The activity specification of resource requirements to evaluate at runtime for potential violations.
 * __Effects__ - The effect that the activity can have on resources (start and end effect).
 
-####EObjectDef
+####ObjectDef
 The ObjectDef is a way to specify the additional objects in the planning scenario. CrewMembers are a great example in that they are complex objects that have time, claim and availability restrictions.
 
 ####EResourceDef
