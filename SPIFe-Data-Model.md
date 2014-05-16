@@ -19,14 +19,11 @@ Some of the most salient features of the activity definition are:
 * __Requirements__ - The activity specification of resource requirements to evaluate at runtime for potential violations.
 * __Effects__ - The effect that the activity can have on resources (start and end effect).
 
-####ObjectDef
+####EObjectDef
 The ObjectDef is a way to specify the additional objects in the planning scenario. CrewMembers are a great example in that they are complex objects that have time, claim and availability restrictions.
 
-####Resource
+####EResourceDef
 Resources are defined as the environmental things we wish to track. They can either be in terms of discrete modes (StateResource) or numeric resources that have either a maximum capacity of one (IndividualResourceType) or a range of possible values (NumericResource).
-
-####ContainerDef
-The definition of the container metadata across OPTIMIS. Similar to ActivityDef, but simpler (no effects, requirements, etc)
 
 ----
 ###EPlan
