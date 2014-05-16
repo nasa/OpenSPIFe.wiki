@@ -36,4 +36,10 @@ As opposite to the Activity Dictionary, the plan model is actually an EMF ecore 
 
 >EMF models used in SPIFe can generally be found as files with the extension .ecore in the model folder of a plugin.
 
-All plan elements have a reference property called 'data' which holds onto any EMF object and makes it editable without the need for compilation. Note that this holds onto an EMF EClass and not necessarily an EActivityDef object. This allows for expanded association of Activities and the data that it can hold.
+All plan elements have a reference property called 'data' which holds onto any EMF object and makes it editable without the need for compilation. Note that this holds onto an EMF EClass and not necessarily an EActivityDef object like in the eAD. This allows for expanded association of Activities and the data that it can hold.
+
+[!model](https://raw.githubusercontent.com/abencomo/images/master/PlanModel.png)
+
+The plan hierarchy is modeled using parent and children references (similar to UML associations).  Instances of EActivity and EActivityGroup can have a parent so they extend EPlanChild, while instances of EActivityGroup and EPlan can have children so they extend EPlanParent.  (Instances of EActivity can also have other instances of EActivity as children (subactivities) but that capability is not used in Score or APEX.)  Both EPlanChild and EPlanParent extend EPlanElement, which represents the common aspects of all three concrete classes such as a name attribute, a unique persistent identifier for an element ("persistentID"), and the depth of an element in the plan hierarchy ("depth").
+
+The core plan representation only models the structural aspects of a plan; other aspects are modeled for each instance of EPlanElement by associating instances of EMember using the members reference.  A number of different subclasses of EMember have been defined to model different types of information that may be important in representing and analyzing plans. The CommonMember class has attributes affecting the display appearance of a plan element such as "color", "expanded", and "visible" and well as a "notes" attribute for associating descriptive text and a "diffID" attribute used in comparing plans.
