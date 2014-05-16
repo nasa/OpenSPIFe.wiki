@@ -10,7 +10,7 @@ SPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars Land
 ## Getting Started
 1. [Development Environment](https://github.com/nasa/OpenSPIFe/wiki/Development-Environment)
 1. Building SPIFe product artifacts
-1. [User Interface Concepts](https://github.com/nasa/OpenSPIFe/wiki/User-Interface-Concepts)
+1. [User Interface Concepts](https://github.com/nasa/OpenSPIFe/wiki/Concepts-and-Components)
 1. Quick Tour
     1. Views and Editors
     1. Manipulating Activities
