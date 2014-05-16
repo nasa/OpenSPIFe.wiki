@@ -38,7 +38,7 @@ As opposite to the Activity Dictionary, the plan model is actually an EMF ecore 
 
 All plan elements have a reference property called 'data' which holds onto any EMF object and makes it editable without the need for compilation. Note that this holds onto an EMF EClass and not necessarily an EActivityDef object like in the eAD. This allows for expanded association of Activities and the data that it can hold.
 
-[!model](https://raw.githubusercontent.com/abencomo/images/master/PlanModel.png)
+![plan_model](https://raw.githubusercontent.com/abencomo/images/master/PlanModel.png)
 
 The plan hierarchy is modeled using parent and children references (similar to UML associations).  Instances of EActivity and EActivityGroup can have a parent so they extend EPlanChild, while instances of EActivityGroup and EPlan can have children so they extend EPlanParent.  (Instances of EActivity can also have other instances of EActivity as children (subactivities) but that capability is not used in Score or APEX.)  Both EPlanChild and EPlanParent extend EPlanElement, which represents the common aspects of all three concrete classes such as a name attribute, a unique persistent identifier for an element ("persistentID"), and the depth of an element in the plan hierarchy ("depth").
 
