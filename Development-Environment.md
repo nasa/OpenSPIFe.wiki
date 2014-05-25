@@ -54,7 +54,7 @@ The Target Platform refers to the plug-ins which SPIFe will be built and run aga
 
 ![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
 
-The Target Content dialog should now look like the one on step 3 so now complete that step.
+The Target Content dialog should now look like the one shown on step 3 so complete that step.
 
 ---
 ### Launch SPIFe from Eclipse
