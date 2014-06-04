@@ -8,6 +8,6 @@ http://download.eclipse.org/tools/buckminster/updates-4.3
 
 The three main features to install are: **Buckminster - Core**, **Buckminster - Git Support**, and **Buckminster - PDE**.
 
-
+![1-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Buckminster_updates_site.png?api=v2)
 
 ---
