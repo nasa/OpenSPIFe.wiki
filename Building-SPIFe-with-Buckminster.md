@@ -18,6 +18,7 @@ The zip file contains platform specific executables so for example, you can buil
 
 ![1-2](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
+
 ![1-3](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Definition.png?api=v2)
 
 ---
