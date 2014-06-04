@@ -10,10 +10,11 @@ The three main features to install are: **Buckminster - Core**, **Buckminster - 
 
 ![1-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Buckminster_updates_site.png?api=v2)
 
->If you are planning to create builds artifacts for multiple platforms, then you need to add the Delta Pack to the SPIFe target platform (SPIFe.target) defined inside the _feature_gov.nasa.arc.spife plugin. To download the delta pack from Eclipse, go to:
+Notice that if you are planning to create builds artifacts for multiple platforms, then you need to add the Delta Pack to the SPIFe target platform (SPIFe.target) defined inside the _feature_gov.nasa.arc.spife plugin. To download the delta pack from Eclipse, go to:
 
 http://download.eclipse.org/eclipse/downloads/drops4/R-4.3-201306052000/download.php?dropFile=eclipse-4.3-delta-pack.zip
 
+The zip file contains platform specific executables so you can build SPIFe for Linux on Windows for example. Go to Window -> Preferences -> Plug-in Development -> Target Platform. Edit your custom Target Definition and add the location of the eclipse folder located inside the downloaded zip.
 
 
 ---
