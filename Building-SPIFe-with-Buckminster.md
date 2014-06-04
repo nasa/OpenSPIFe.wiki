@@ -6,4 +6,8 @@ To install Buckminster in your Eclipse IDE, you need to use the repository that 
 
 http://download.eclipse.org/tools/buckminster/updates-4.3
 
+The three main features to install are: **Buckminster - Core**, **Buckminster - Git Support**, and **Buckminster - PDE**.
+
+
+
 ---
