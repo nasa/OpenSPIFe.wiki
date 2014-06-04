@@ -24,4 +24,4 @@ The zip file contains platform specific executables so for example, you can buil
 
 ### Building the Product
 
-The _feature_gov.nasa.arc.spife project already includes a **build** folder containing the product.ant file; which calls the p2.director ant task and it will be used for building the product.
+The _**_feature_gov.nasa.arc.spife**_ project already includes a **build** folder containing the product.ant file; which calls the p2.director ant task and it will be used for building the product.
