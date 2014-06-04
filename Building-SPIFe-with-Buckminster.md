@@ -14,7 +14,7 @@ Notice that if you are planning to create builds artifacts for multiple platform
 
 http://download.eclipse.org/eclipse/downloads/drops4/R-4.3-201306052000/download.php?dropFile=eclipse-4.3-delta-pack.zip
 
-The zip file contains platform specific executables so for example, you can build SPIFe for Linux on a Windows system. To accomplish that, then you need to add the Delta Pack to the SPIFe.target defined inside the _feature_gov.nasa.arc.spife project. Open the target file with Target Editor and add to the Target Definition the location of the folder where you uncompressed the content the downloaded zip, as shown below.
+The zip file contains platform specific executables so for example, you can build SPIFe for Linux on a Windows system. To accomplish that, then you need to add the Delta Pack to the **SPIFe.target** defined inside the **__feature_gov.nasa.arc.spife_** project. Open the target file with Target Editor and add to the Target Definition the location of the folder where you uncompressed the content the downloaded zip, as shown below.
 
 ![1-2](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
@@ -24,4 +24,4 @@ The zip file contains platform specific executables so for example, you can buil
 
 ### Building the Product
 
-The _**_feature_gov.nasa.arc.spife**_ project already includes a **build** folder containing the product.ant file; which calls the p2.director ant task and it will be used for building the product.
+The _**_feature_gov.nasa.arc.spife**_ project already includes a **build** folder containing the **product.ant** file; which calls the p2.director ant task and it will be used for building the product.
