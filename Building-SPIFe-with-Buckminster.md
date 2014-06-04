@@ -21,3 +21,7 @@ The zip file contains platform specific executables so for example, you can buil
 ![1-3](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Definition.png?api=v2)
 
 ***
+
+### Building the Product
+
+The _feature_gov.nasa.arc.spife project already includes a **build** folder containing the product.ant file; which calls the p2.director ant task and it will be used for building the product.
