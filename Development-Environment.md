@@ -57,11 +57,11 @@ The SPIFe target platform is defined in a target definition file named **SPIFe.t
 ---
 ### Launch SPIFe from Eclipse
 
-1) From Eclipse top menu, navigate to "Run" and select "Debug Configurations..."
+1) From Eclipse Package Explorer, expand the **_feature_gov.nasa.arc.spife** project and open the SPIFe.product file.
 
-2) On the left side tree, select "SPIFe.product" under "Eclipse Application" and click "Debug"
+2) Select the "**Launch an Eclipse application in Debug mode**" link.
 
-![3-2](https://raw.githubusercontent.com/abencomo/images/master/Launch_Configuration.png)
+![3-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/LaunchSPIFe.png?api=v2)
 
 If you see SPIFe as shown below, then **Congratulations!**  Your development environment is now set up.
 
