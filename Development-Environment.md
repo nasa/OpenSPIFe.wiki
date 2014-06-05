@@ -48,9 +48,13 @@ The SPIFe target platform is defined in a target definition file named **SPIFe.t
 
 top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
-2) Once the editor is open, it will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
+2) It will take a few seconds for the editor to retrieve the required bundles from the eclipse.org site.  Once it completes, then click on the **Set As Target Platform** link on the top right corner. That will trigger a full build of the workspace and fix the errors previously shown in the Problems view.
 
-![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
+![2-2](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/SetAsTargetPlatform.png?api=v2)
+
+if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
+
+
 
 3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.  To fix that go to step 4.
 
