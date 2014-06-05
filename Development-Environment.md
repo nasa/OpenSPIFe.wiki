@@ -46,7 +46,7 @@ The SPIFe target platform is defined in a target definition file named **SPIFe.t
 
 ![2-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
-'It will take a few seconds for the editor to retrieve the required bundles from the eclipse.org site.
+>Notice that it will take a few seconds for the editor to retrieve the required bundles from the eclipse.org site.
 
 2) Click on the **Set As Target Platform** link on the top right corner. That will trigger a full build of the workspace and fix the errors previously shown in the Problems view.
 
