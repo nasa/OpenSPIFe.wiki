@@ -34,7 +34,7 @@ If you don't have these tools installed, then download and install the following
 
 ![1-9](https://github.com/abencomo/images/raw/master/ImportFromGit_5.png)
 
-NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
+>NOTE: After the projects have been imported, the Problems view will show errors.  That is okay, we will clear them out in the next section.
 
 ---
 ### Select the SPIFe target definition
@@ -46,13 +46,13 @@ The SPIFe target platform is defined in a target definition file named **SPIFe.t
 
 ![2-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
->Notice that it will take a few seconds for the editor to retrieve the required bundles from the eclipse.org site.
+>Notice that it will take a few seconds for the editor to retrieve the required bundles from the eclipse.org site. This process will resolve all the specified requirements, possibly downloading them from remote repositories, and installing them in a separate place so that will not conflict with you Eclipse installation.
 
-2) Click on the **Set As Target Platform** link on the top right corner. That will trigger a full build of the workspace and fix the errors previously shown in the Problems view.
+2) Then, click on the **Set As Target Platform** link located on the top right corner. That will trigger a full build of the workspace and fix the errors previously shown in the Problems view.
 
 ![2-2](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/SetAsTargetPlatform.png?api=v2)
 
-if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
+>NOTE: If the Target Editor shows broken locations, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles. Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
 
 
 
