@@ -52,19 +52,7 @@ The SPIFe target platform is defined in a target definition file named **SPIFe.t
 
 ![2-2](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/SetAsTargetPlatform.png?api=v2)
 
->NOTE: If the Target Editor shows broken locations, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles. Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
-
-
-
-3) It will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.  To fix that go to step 4.
-
-![2-3](https://github.com/abencomo/images/raw/master/Target_Bundles.png)
-
-4) If the Target dialog looks like the one shown below, then you need to select the "../nebula/snapshot" target and click the "**Updated**" button.
-
-![2-4](https://raw.githubusercontent.com/abencomo/images/master/Broken_Target_1.png)
-
-The Target Content dialog should now look like the one shown on step 3 so complete that step.
+>NOTE: If the Target Editor shows broken locations, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles. Select one of the locations (e.g. "../nebula/snapshot") and click the "**Updated**" button. That should fix the problem.
 
 ---
 ### Launch SPIFe from Eclipse
