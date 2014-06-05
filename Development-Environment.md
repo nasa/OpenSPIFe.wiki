@@ -42,8 +42,9 @@ The **Target Platform** is set of features and plugins that SPIFe depends on for
 
 The SPIFe target platform is defined in a target definition file named **SPIFe.target**, located inside the _**_feature_gov.nasa.arc.spife**_ project and it can set as the current target platform using the **Target Editor** or the Eclipse corresponding **Preferences** page.
 
-1) From Eclipse Package Explorer, expand the _**_feature_gov.nasa.arc.spife**_ project and right click on the **SPIFe.target** file.  Then, select Open With > 
+1) From Eclipse Package Explorer, expand the _**_feature_gov.nasa.arc.spife**_ project and right click on the **SPIFe.target** file to display the context menu.  Then, select Open With and click on Target Editor option. 
 
+![2-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
 top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
