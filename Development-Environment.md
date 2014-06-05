@@ -42,13 +42,13 @@ The **Target Platform** is set of features and plugins that SPIFe depends on for
 
 The SPIFe target platform is defined in a target definition file named **SPIFe.target**, located inside the _**_feature_gov.nasa.arc.spife**_ project and it can set as the current target platform using the **Target Editor** or the Eclipse corresponding **Preferences** page.
 
-1) From Eclipse Package Explorer, expand the _**_feature_gov.nasa.arc.spife**_ project and right click on the **SPIFe.target** file to display the context menu.  Then, select Open With and click on Target Editor option. 
+1) From Eclipse Package Explorer, expand the _**_feature_gov.nasa.arc.spife**_ project and right click on the **SPIFe.target** file to display the context menu.  Then, select **Open With** and click on **Target Editor** option. 
 
 ![2-1](https://babelfish.arc.nasa.gov/confluence/download/attachments/40501832/Target_Editor.png?api=v2)
 
 top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
-2) Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
+2) Once the editor is open, it will take a few seconds to retrieve the required bundles from the eclipse.org site.  Once it completes, then the dialog should list the target content as shown below. If that is the case, then click "Finish" and "OK" on Preferences dialog. Otherwise, if there are errors, then it means you have a broken target definition probably caused by eclipse workspace cache (aka bundle pool) of the target bundles.Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
 
 ![2-2](https://github.com/abencomo/images/raw/master/Target_1.png)
 
