@@ -38,9 +38,14 @@ NOTE: After the projects have been imported, the Problems view will show errors.
 
 ---
 ### Select the SPIFe target definition
-The Target Platform refers to the plug-ins which SPIFe will be built and run against. SPIFe target definition is managed on the Target Platform Preference page.
+The **Target Platform** is set of features and plugins that SPIFe depends on for compiling, testing, and running. It allows you to run and test SPIFe against dependencies without installing them in your Eclipse development environment; which you may be already using to develop other applications.
 
-1) From Eclipse top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
+SPIFe target platform is defined in target definition file named **SPIFe.target** located inside the _**_feature_gov.nasa.arc.spife**_ project and it can set as the current target platform using the **Target Editor** or using the Eclipse corresponding **Preferences** page.
+
+1) From Eclipse Package Explorer, expand the _**_feature_gov.nasa.arc.spife**_ project and right click on the **SPIFe.target** file.  Then, select Open With > 
+
+
+top menu, navigate to "Window" and select "Preferences..." (On OSX: Eclipse > Preferences...)
 
 2) Type "target" in the search box, select the SPIFe target, and click "**Edit...**"
 
