@@ -30,7 +30,7 @@ If you don't have these tools installed, then download and install the following
 
 ![1-8](https://github.com/abencomo/images/raw/master/ImportFromGit_4.png)
 
-9) Import all the projects, check click "Next" and then "Finish"
+9) Select all the projects, check click "Next" and then "Finish"
 
 ![1-9](https://github.com/abencomo/images/raw/master/ImportFromGit_5.png)
 
