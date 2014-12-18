@@ -12,7 +12,7 @@ OpenSPIFe has been used on the Mars Exploration Rover mission, the Phoenix Mars 
 1. [Building SPIFe with Buckminster](https://github.com/nasa/OpenSPIFe/wiki/Building-SPIFe-with-Buckminster)
 1. [Components and Concepts](https://github.com/nasa/OpenSPIFe/wiki/Components-and-Concepts)
 1. [Data Model](https://github.com/nasa/OpenSPIFe/wiki/Data-Model)
-1. EUROPA Planner
+1. [EUROPA Planner](https://github.com/nasa/europa/wiki)
 1. [Help Documentation](https://babelfish.arc.nasa.gov/confluence/display/OpenSPIFe/Quick+Start)
 1. [Code Repository](https://github.com/nasa/OpenSPIFe)
 1. [Bug Tracker](https://github.com/nasa/OpenSPIFe/issues)
